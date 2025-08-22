@@ -1,5 +1,6 @@
 import React from "react";
 import { FiSend, FiMail, FiPhone, FiMapPin } from "react-icons/fi";
+import Button from "./Button";
 
 const Contact = () => {
   return (
@@ -58,12 +59,12 @@ const Contact = () => {
             />
           </div>
 
-          <button
+          <Button
             type="submit"
-            className="flex items-center gap-2 bg-[#00D2FF] hover:bg-[#00bde6] transition text-white px-6 py-3 rounded-lg font-medium"
+            className="w-full text-white px-6 py-3 flex items-center"
           >
-            Send Message <FiSend />
-          </button>
+            Send Message
+          </Button>
         </form>
       </div>
     </div>
